@@ -1,0 +1,26 @@
+Qty,References,Value,Manufacturer,MPN,Footprint,Description
+1,J1,XT60PW-M,Amass,XT60PW-M,Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal,"Battery input, XT60 male, right-angle PCB"
+1,F1,25A,Keystone / Littelfuse,3568-20 + 0297025.WXNV,Fuse:Fuseholder_Blade_Mini_Keystone_3568,"Main fuse holder (mini blade, 30 A rated) + 25 A ATM fuse"
+1,D1,SMAJ18CA,Littelfuse,SMAJ18CA,Diode_SMD:D_SMA,"TVS, bidirectional, 18 V standoff, 29.2 V clamp, 400 W (SMA)"
+1,C1,220uF 35V,Panasonic,EEE-FK1V221P,Capacitor_SMD:CP_Elec_10x10,Bulk electrolytic
+2,C2 C3,10uF 50V,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,Ceramic X7R 1210
+10,TP1 TP2 TP101 TP103 TP201 TP202 TP203 TP301 TP302 TP303,TP,Keystone,5000,TestPoint:TestPoint_Keystone_5000-5004_Miniature,Test point loop
+4,H1 H2 H3 H4,M3,,"(M3 hole, no part)",MountingHole:MountingHole_3.2mm_M3,Mounting hole
+2,F101 F301,7.5A,Keystone / Littelfuse,3568 + 029707.5WXNV,Fuse:Fuseholder_Blade_Mini_Keystone_3568,Rail fuse holder + 7.5 A ATM fuse
+3,Q101 Q201 Q301,SI7149ADP,Vishay,SI7149ADP-T1-GE3,Package_SO:PowerPAK_SO-8_Single,"P-FET -30 V, 5.2 mOhm, reverse protection"
+3,D101 D201 D301,BZT52C12,Diodes Inc,BZT52C12-7-F,Diode_SMD:D_SOD-123,"12 V zener, gate clamp"
+3,R101 R201 R301,10k,Yageo,RC0805FR-0710KL,Resistor_SMD:R_0805_2012Metric,Gate pull-down
+5,C101 C201 C203 C301 C303,22uF 35V,TDK,C3225X7R1V226M250AC,Capacitor_SMD:C_1210_3225Metric,Ceramic X7R 1210
+5,C102 C202 C204 C302 C304,100uF 35V,Panasonic,EEE-FK1V101XP,Capacitor_SMD:CP_Elec_6.3x7.7,"Electrolytic, damping (ESR ~0.3 ohm)"
+2,U101 U201,REG AREA,,(regulator team),PDB:REG_AREA_50x25,"Regulator area 50x25 mm + 2 mm gap (U101: LT8648SJV#PBF 12 V buck; U201: 24 V regulator TBD)"
+1,R102,4.7k,Yageo,RC0805FR-074K7L,Resistor_SMD:R_0805_2012Metric,LED resistor (12 V rail)
+3,D102 D202 D302,Green,Kingbright,APT2012SGC,LED_SMD:LED_0805_2012Metric,Power LED
+4,J101 J102 J201 J301,Screw 4P,Phoenix Contact,1729144,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal","Output terminal, 5.08 mm, 4-pos"
+1,J103,12V jack,CUI Devices,PJ-063AH,Connector_BarrelJack:BarrelJack_CUI_PJ-063AH_Horizontal,"12 V barrel jack, 2.0 mm pin"
+1,F201,3A,Keystone / Littelfuse,3568 + 0297003.WXNV,Fuse:Fuseholder_Blade_Mini_Keystone_3568,Rail fuse holder + 3 A ATM fuse
+2,L201 L301,10uH,Bourns,SRP1265A-100M,Inductor_SMD:L_Bourns_SRP1245A,"Input filter inductor, 10 A, 15.5 A sat, 16.5 mOhm"
+1,L202,2.2uH,Coilcraft,XAL7030-222MEC,Inductor_SMD:L_Coilcraft_XAL7030-222,"24 V output filter inductor, 18 A sat, 15.1 mOhm"
+2,R202 R302,10k,Yageo,RC0805FR-0710KL,Resistor_SMD:R_0805_2012Metric,LED resistor
+1,RV301,10k trim,Bourns,3296W-1-103LF,Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical,Variable rail set point (TBD value)
+1,U301,REG AREA,,(regulator team),PDB:REG_AREA_50x25_TRIM,"Regulator team area 50x25 mm + 2 mm gap, with trimmer pads"
+1,L302,1uH,Coilcraft,XAL7030-102MEC,Inductor_SMD:L_Coilcraft_XAL7030-102,"Output filter inductor, 28 A sat, 5 mOhm"
