@@ -1,0 +1,6 @@
+[submodule "modules/24v"]
+	path = modules/24v
+	url = https://github.com/aQuatonomous/elec-24V_VR-26-27
+[submodule "modules/12v"]
+	path = modules/12v
+	url = https://github.com/aQuatonomous/elec-12V_VR-26-27
