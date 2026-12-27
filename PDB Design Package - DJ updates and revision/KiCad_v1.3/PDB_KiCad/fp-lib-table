@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "PDB")(type "KiCad")(uri "${KIPRJMOD}/PDB.pretty")(options "")(descr "aQuatonomous PDB project footprints"))
+)
