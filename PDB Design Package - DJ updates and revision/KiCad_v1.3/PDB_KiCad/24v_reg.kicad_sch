@@ -4,5 +4,5314 @@
 	(generator_version "10.0")
 	(uuid "c970cfc8-ca4b-42ee-8fec-bb358fde9be5")
 	(paper "A4")
-	(lib_symbols)
+	(lib_symbols
+		(symbol "Device:C_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Small"
+				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "capacitor cap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3302)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:L"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L"
+				(at -1.27 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "L"
+				(at 1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Inductor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "inductor choke coil reactor magnetic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "L_0_1"
+				(arc
+					(start 0 2.54)
+					(mid 0.6323 1.905)
+					(end 0 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.27)
+					(mid 0.6323 0.635)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.6323 -0.635)
+					(end 0 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid 0.6323 -1.905)
+					(end 0 -2.54)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "L_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R_US"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_US"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 1.016 -0.254 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor, US symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_US_0_1"
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.286) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_US_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GNDREF"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GNDREF"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GNDREF_0_1"
+				(polyline
+					(pts
+						(xy -0.635 -1.905) (xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.127 -2.54) (xy 0.127 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GNDREF_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "vreg:LT8337EV-1-PBF"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U1"
+				(at 27.94 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "LT8337EV-1-PBF"
+				(at 27.94 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "LQFN16_3X3X0.95_ADI"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "LT8337EV-1-PBF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "LT8337EV-1#PBF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LQFN16_3X3X0.95_ADI LQFN16_3X3X0.95_ADI-M LQFN16_3X3X0.95_ADI-L"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LT8337EV-1-PBF_0_1"
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 -30.48)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -30.48) (xy 48.26 -30.48)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 48.26 5.08) (xy 7.62 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 48.26 -30.48) (xy 48.26 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at 0 0 0)
+					(length 7.62)
+					(name "SYNC/MODE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -2.54 0)
+					(length 7.62)
+					(name "RT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 0 -5.08 0)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -7.62 0)
+					(length 7.62)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 0 -10.16 0)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 0 -12.7 0)
+					(length 7.62)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 0 -15.24 0)
+					(length 7.62)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 0 -17.78 0)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 0 -20.32 0)
+					(length 7.62)
+					(name "SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 0 -22.86 0)
+					(length 7.62)
+					(name "SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -25.4 180)
+					(length 7.62)
+					(name "SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 55.88 -22.86 180)
+					(length 7.62)
+					(name "BST"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 55.88 -20.32 180)
+					(length 7.62)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 55.88 -17.78 180)
+					(length 7.62)
+					(name "EN/UVLO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 55.88 -15.24 180)
+					(length 7.62)
+					(name "INTVCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 55.88 -10.16 180)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 55.88 -7.62 180)
+					(length 7.62)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 55.88 -5.08 180)
+					(length 7.62)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 55.88 -2.54 180)
+					(length 7.62)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 55.88 0 180)
+					(length 7.62)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "LT8337EV-1-PBF_1_1"
+				(pin output line
+					(at 55.88 -12.7 180)
+					(length 7.62)
+					(name "VC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 52.07 94.742)
+		(end 69.85 116.84)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "04e6267d-3185-488a-88a5-4fe67aafef5b")
+	)
+	(rectangle
+		(start 52.07 75.946)
+		(end 69.85 94.742)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "12494037-80a4-4fe1-b344-b4a567e10dcf")
+	)
+	(rectangle
+		(start 12.192 84.328)
+		(end 52.07 116.84)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a2434d2a-cd9f-43f9-ad91-1f41e8a40370")
+	)
+	(rectangle
+		(start 12.192 37.846)
+		(end 52.07 70.358)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "be23af82-0eb2-431e-937b-752ca5b3c183")
+	)
+	(rectangle
+		(start 12.192 116.84)
+		(end 69.85 151.384)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c3f93f1d-0fc3-489b-8a24-f59570c8525a")
+	)
+	(rectangle
+		(start 36.83 70.358)
+		(end 52.07 84.328)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c7de9aca-fca4-46a2-8225-f96765f64ba8")
+	)
+	(rectangle
+		(start 12.192 11.938)
+		(end 52.07 37.846)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c83f42e5-fe9f-4c31-8f65-cce8a37d7c4c")
+	)
+	(rectangle
+		(start 244.856 12.192)
+		(end 284.734 44.704)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d7576e23-dbc4-4c25-9c9f-e6d5cd647c3f")
+	)
+	(rectangle
+		(start 12.192 70.358)
+		(end 36.83 84.328)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f37e500d-bd06-4ecd-ad14-24f1979ef6f9")
+	)
+	(text "24V regulator"
+		(exclude_from_sim no)
+		(at 193.294 189.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0981c8fc-cd6d-4f01-bfa3-f7461fbfedc8")
+	)
+	(text "input RC circuit"
+		(exclude_from_sim no)
+		(at 20.574 39.624 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "139a104d-eb1a-4faf-ba35-acd2077d1bf4")
+	)
+	(text "Dec 26th, 2026"
+		(exclude_from_sim no)
+		(at 214.63 193.294 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1b012ba3-591a-4272-884b-715ec39b59f2")
+	)
+	(text "BST cap"
+		(exclude_from_sim no)
+		(at 42.164 71.882 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "74d9d3f1-61ba-498d-b175-a4f750f9f421")
+	)
+	(text "RT circuit"
+		(exclude_from_sim no)
+		(at 57.404 97.282 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "770a8034-1f4a-4d59-a78d-1396ab1f3452")
+	)
+	(text "Feedback Circuit"
+		(exclude_from_sim no)
+		(at 20.828 85.852 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8a792283-c0ee-448f-9a16-07a02d54b8d2")
+	)
+	(text "Output caps"
+		(exclude_from_sim no)
+		(at 19.304 120.142 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9fc3cb66-879f-4942-afe2-a30ce50a94dd")
+	)
+	(text "VC RC circuit"
+		(exclude_from_sim no)
+		(at 251.714 14.478 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a1fc1bf3-089a-4dbd-ad1c-7006ba5b7320")
+	)
+	(text "Output capacitors"
+		(exclude_from_sim no)
+		(at 21.336 13.716 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b4b54892-c829-4b13-a273-a4b59cd69db8")
+	)
+	(text "INTVcc cap"
+		(exclude_from_sim no)
+		(at 57.912 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "bd201adb-99e5-4aec-a887-1d52249d74ba")
+	)
+	(text "DJ"
+		(exclude_from_sim no)
+		(at 269.24 193.294 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "efec2b1a-0c57-44e7-94d9-eac7fc61fe46")
+	)
+	(text "Regulating Inductor"
+		(exclude_from_sim no)
+		(at 22.098 71.882 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "fb79a72b-4179-4b70-875f-4348a5b5f261")
+	)
+	(junction
+		(at 23.876 43.942)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0675ed0a-cf23-411d-bc76-85411fb5aecd")
+	)
+	(junction
+		(at 43.688 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "30653a5a-3265-46e1-89a6-593fb213375f")
+	)
+	(junction
+		(at 34.798 55.626)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3b6961e8-8581-4d0b-b924-403fbb918eea")
+	)
+	(junction
+		(at 34.798 137.414)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7bf1aeb4-a9a1-4660-b68f-58cfc3f72895")
+	)
+	(junction
+		(at 43.688 137.414)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "821bf69f-fe2a-4a29-9723-dda70e029571")
+	)
+	(junction
+		(at 22.352 100.838)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "afc08ccf-a0ee-4ded-b598-86d729c76c11")
+	)
+	(junction
+		(at 32.766 100.838)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ca39af36-f3bb-4439-ad11-838f66719e50")
+	)
+	(junction
+		(at 262.382 20.574)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db9c8a10-014b-4cb0-a107-678ca5fad30a")
+	)
+	(junction
+		(at 32.766 91.948)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e2ccc8d6-8d43-487d-af4b-594ca50a6352")
+	)
+	(junction
+		(at 29.464 137.414)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e8831a4d-c18e-4f4f-98a7-137c76dcff15")
+	)
+	(junction
+		(at 126.238 72.644)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee3c75b9-6c87-41b8-b649-76eb5b81a884")
+	)
+	(junction
+		(at 34.798 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f6b7ddfe-8040-4205-aa1c-485183da7d0b")
+	)
+	(wire
+		(pts
+			(xy 23.876 43.942) (xy 34.798 43.942)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "158cbb4a-8023-40f6-93b9-9b9a8c880397")
+	)
+	(wire
+		(pts
+			(xy 182.118 80.899) (xy 126.238 80.899)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "170cbc30-6be0-4948-a995-fe256abcf31f")
+	)
+	(wire
+		(pts
+			(xy 22.352 97.028) (xy 22.352 100.838)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18792ac1-c107-45f4-b8f4-2bf37223d4a7")
+	)
+	(wire
+		(pts
+			(xy 22.352 100.838) (xy 32.766 100.838)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20b55062-7a23-44f3-8b44-3e52d6bd3a49")
+	)
+	(wire
+		(pts
+			(xy 34.798 129.54) (xy 43.688 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "263525e0-81fa-4f48-b6fa-2d52d4c72c43")
+	)
+	(wire
+		(pts
+			(xy 121.92 62.484) (xy 126.238 62.484)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27de3118-0577-4d97-9847-d5cf8a1a0636")
+	)
+	(wire
+		(pts
+			(xy 266.446 20.574) (xy 262.382 20.574)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2eedaf7d-eea5-4634-b394-dfd65f869635")
+	)
+	(wire
+		(pts
+			(xy 34.798 55.626) (xy 34.798 56.896)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33e27d77-93eb-4105-bd66-f08a43acb2cc")
+	)
+	(wire
+		(pts
+			(xy 25.908 137.414) (xy 25.908 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33e77248-a546-4b24-9a50-801d88d48c05")
+	)
+	(wire
+		(pts
+			(xy 43.688 137.414) (xy 43.688 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39c41300-abfe-4a06-ae22-efec21d882ab")
+	)
+	(wire
+		(pts
+			(xy 121.666 52.324) (xy 126.238 52.324)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45cba812-2387-48be-a28b-4109ccf02e3c")
+	)
+	(wire
+		(pts
+			(xy 40.64 82.55) (xy 40.64 79.756)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d98730d-8482-4ed8-94d1-02ed578a85dc")
+	)
+	(wire
+		(pts
+			(xy 184.15 72.644) (xy 182.118 72.644)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "510ce72b-6f62-4e5f-b054-52aebbbc5424")
+	)
+	(wire
+		(pts
+			(xy 126.238 72.644) (xy 126.238 80.899)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54b66a95-41db-4bca-9ecf-b1ad878003d8")
+	)
+	(wire
+		(pts
+			(xy 250.19 20.574) (xy 262.382 20.574)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59b15d27-ca3b-4593-bfea-b16a6dccb31d")
+	)
+	(wire
+		(pts
+			(xy 20.828 100.838) (xy 22.352 100.838)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e214a95-e941-48cf-97df-cd257381922b")
+	)
+	(wire
+		(pts
+			(xy 32.766 99.568) (xy 32.766 100.838)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f0ca126-b3f5-4267-887f-754de0cd13bc")
+	)
+	(wire
+		(pts
+			(xy 25.908 137.414) (xy 29.464 137.414)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ca6f219-f00e-4d81-b72d-39f9e02db471")
+	)
+	(wire
+		(pts
+			(xy 25.908 129.54) (xy 34.798 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f69ad86-53fc-4e87-a01e-ede855d897e4")
+	)
+	(wire
+		(pts
+			(xy 182.118 65.024) (xy 184.404 65.024)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e52d00b-07ad-4eb2-8de5-aedd55c6dc33")
+	)
+	(wire
+		(pts
+			(xy 126.238 70.104) (xy 126.238 72.644)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97aed291-f1af-4fa1-acf8-2de1462b5587")
+	)
+	(wire
+		(pts
+			(xy 121.92 65.024) (xy 126.238 65.024)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c1c6d00-a38e-489a-a6c7-31859951c138")
+	)
+	(wire
+		(pts
+			(xy 43.688 137.414) (xy 52.578 137.414)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0df1bf9-a483-44b9-bb1d-07f94fbadb86")
+	)
+	(wire
+		(pts
+			(xy 121.666 57.404) (xy 126.238 57.404)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a175e095-e3ca-4b7b-b23b-a30425814978")
+	)
+	(wire
+		(pts
+			(xy 182.118 75.184) (xy 182.118 80.899)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a44349ef-2b6d-4f1b-8aa7-d4e0917e1264")
+	)
+	(wire
+		(pts
+			(xy 34.798 137.414) (xy 43.688 137.414)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4c00f97-9aa0-40c0-997e-bb25eb09dd2b")
+	)
+	(wire
+		(pts
+			(xy 182.118 70.104) (xy 184.15 70.104)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad6444a9-1dde-4909-8a6e-25eefef3ee36")
+	)
+	(wire
+		(pts
+			(xy 20.066 43.942) (xy 23.876 43.942)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0338ee3-4342-4636-bc5b-2cf896209538")
+	)
+	(wire
+		(pts
+			(xy 43.688 129.54) (xy 52.578 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3bf0dc8-c242-4a22-98ee-242a3f7732eb")
+	)
+	(wire
+		(pts
+			(xy 52.578 137.414) (xy 52.578 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6c10f3c-72b1-4b12-8c87-ffef4c455667")
+	)
+	(wire
+		(pts
+			(xy 32.766 100.838) (xy 32.766 101.092)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b991b7ad-4f1a-4bdf-9c4a-0a11e98e44e5")
+	)
+	(wire
+		(pts
+			(xy 23.876 43.942) (xy 23.876 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf81b009-ad23-4c99-b7d1-042c1ffecd61")
+	)
+	(wire
+		(pts
+			(xy 34.798 53.848) (xy 34.798 55.626)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3380b19-030b-4e64-9f80-2a41ab5be588")
+	)
+	(wire
+		(pts
+			(xy 34.798 137.414) (xy 34.798 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc4d02db-9936-46a2-b504-5496255643e0")
+	)
+	(wire
+		(pts
+			(xy 34.798 43.942) (xy 34.798 46.228)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6720580-6949-4ced-8bca-fa5000d4e141")
+	)
+	(wire
+		(pts
+			(xy 184.658 62.484) (xy 182.118 62.484)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d79abe91-888d-4edd-9657-326fa127dace")
+	)
+	(wire
+		(pts
+			(xy 22.352 91.948) (xy 32.766 91.948)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dac4a0a2-90da-4673-a42e-40219706fa78")
+	)
+	(wire
+		(pts
+			(xy 29.464 137.414) (xy 34.798 137.414)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc51b407-b3a3-40de-aa96-a6373c661b0a")
+	)
+	(wire
+		(pts
+			(xy 183.896 67.564) (xy 182.118 67.564)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd11d939-b916-43b0-b753-7d7a90b9a698")
+	)
+	(wire
+		(pts
+			(xy 35.306 91.948) (xy 32.766 91.948)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eaf06fda-0df4-4078-ae03-14a27a5a864e")
+	)
+	(wire
+		(pts
+			(xy 34.798 55.626) (xy 37.338 55.626)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1ddaf2e-a997-4c73-b55e-938d6d666653")
+	)
+	(label "+24V"
+		(at 31.242 21.082 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "09fe560e-37de-40c0-9e6e-50d773c2e7fc")
+	)
+	(label "+24V"
+		(at 19.812 20.574 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2cf4dc7d-fee1-41fc-8c8f-3364715ac06d")
+	)
+	(label "VC"
+		(at 184.658 62.484 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "360e0370-af77-4e37-8806-85616440deb1")
+	)
+	(label "Vin"
+		(at 184.15 70.104 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3a1d6636-678c-4890-a263-5029d0bef8b9")
+	)
+	(label "BST"
+		(at 184.15 72.644 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3e2797df-56a4-4e44-90ae-2900f3431a7f")
+	)
+	(label "EN{slash}UVLO"
+		(at 37.338 55.626 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "48439164-6528-4148-b862-a280be618ca9")
+	)
+	(label "RT"
+		(at 59.436 99.822 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "627b4138-774f-420c-b8a5-a01e730b84c4")
+	)
+	(label "+24V"
+		(at 121.92 62.484 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6859bb64-12a8-4edf-833f-095cd1a4f3a3")
+	)
+	(label "+24V"
+		(at 25.908 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "73b9ec3d-739e-4d6b-a6f2-dbc073036479")
+	)
+	(label "INTVcc"
+		(at 59.944 81.026 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8649347e-56a7-461a-ab20-561595b80472")
+	)
+	(label "EN{slash}UVLO"
+		(at 183.896 67.564 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8fcb1a40-2801-47f8-be1b-4c84f04b8915")
+	)
+	(label "SW"
+		(at 40.64 74.676 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9609ec08-f62e-4bce-ace0-3876f4ac7a6e")
+	)
+	(label "BST"
+		(at 40.64 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "967a2c2e-cefe-4c14-b7bd-0a7710090136")
+	)
+	(label "+24V"
+		(at 35.306 91.948 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "96a7da70-f42b-4510-97e6-21c8ba0cbe35")
+	)
+	(label "+24V"
+		(at 121.92 65.024 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9c44b895-9752-49a8-955d-b0ab914d11bf")
+	)
+	(label "Vin"
+		(at 21.844 78.994 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "acf0691f-5f9d-43ec-b88e-aadd3a87b2de")
+	)
+	(label "Vin"
+		(at 34.798 43.942 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bb8a419a-e637-4267-bc83-333686c65d5a")
+	)
+	(label "SW"
+		(at 126.238 72.644 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c2e55b04-d6a8-42ca-b016-7514210d1396")
+	)
+	(label "RT"
+		(at 121.666 52.324 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d3e61db8-85ac-4ea0-a4ee-569de1ec9efe")
+	)
+	(label "FB"
+		(at 121.666 57.404 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e23c700c-6d08-4680-a458-e086146a2258")
+	)
+	(label "VC"
+		(at 266.446 20.574 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ecf5c34b-0036-4561-9992-1a1198cbf127")
+	)
+	(label "SW"
+		(at 29.464 78.994 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f69d4739-f728-49e8-b549-65685e863c00")
+	)
+	(label "INTVcc"
+		(at 184.404 65.024 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fb1dfdb4-3375-4237-abaf-ba9c503ee89f")
+	)
+	(label "FB"
+		(at 20.828 100.838 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fe62e96c-8c21-40d8-86ec-2a7d78b861c7")
+	)
+	(global_label "input"
+		(shape input)
+		(at 20.066 43.942 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bccef1d9-aa2f-4ca9-950e-5dae05d8ffea")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 12.3033 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 19.812 25.654 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "026fd6d2-633a-4277-bcd4-c6b3bee709fc")
+		(property "Reference" "#PWR07"
+			(at 19.812 32.004 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 19.812 30.226 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 19.812 25.654 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 19.812 25.654 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 19.812 25.654 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b1e1c8cd-f4fe-46d9-a2e8-b1d9a40f0953")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 23.876 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0f706090-0504-40b1-b906-63dcec4715d3")
+		(property "Reference" "C6"
+			(at 27.178 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 27.178 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 23.876 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 23.876 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 23.876 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "45859e6a-0b81-42b0-9188-de525625059a")
+		)
+		(pin "2"
+			(uuid "551ae61e-a8a7-493d-b317-eec234080a23")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 25.908 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1b20a122-36df-43e6-a346-c9b685f12b4c")
+		(property "Reference" "C7"
+			(at 28.956 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 28.956 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 25.908 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.908 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 25.908 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b03d7932-1d27-47f3-a97e-4f950ac92e67")
+		)
+		(pin "2"
+			(uuid "a11093d2-8792-4e48-84a1-d5ddf233a9f5")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 126.238 49.784 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1ea17fbf-a9b4-44a8-8c07-e137668795ae")
+		(property "Reference" "#PWR033"
+			(at 119.888 49.784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 124.968 47.752 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 126.238 49.784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 126.238 49.784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 126.238 49.784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c807b834-d92a-4f73-84e2-27e31c9c035e")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 262.382 30.734 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "246015df-dc2d-4f33-9304-14848c1e2041")
+		(property "Reference" "C15"
+			(at 265.684 30.734 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220pF"
+			(at 265.684 33.274 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 262.382 30.734 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.382 30.734 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 262.382 30.734 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e99e8d42-9563-4312-8b57-1d133c4055ba")
+		)
+		(pin "2"
+			(uuid "d967a475-6e78-46a5-bb5e-02224b02f972")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "C15")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 34.798 60.706 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2776b08e-f6f8-4ba3-af45-912b884c0cf4")
+		(property "Reference" "R4"
+			(at 37.084 59.4359 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "162K"
+			(at 37.084 61.9759 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.814 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.798 60.706 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 34.798 60.706 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "22db2695-1b1a-4b94-957a-476d94384b41")
+		)
+		(pin "1"
+			(uuid "d40ff7d8-fc07-4b46-a66f-d028565a1bcc")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 59.944 83.566 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "34e0db79-7521-4758-acdd-a345ceddef16")
+		(property "Reference" "C13"
+			(at 62.992 83.566 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 62.992 86.106 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 59.944 83.566 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.944 83.566 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 59.944 83.566 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "342b25ff-ccdb-48ad-882c-029d0cc19dc7")
+		)
+		(pin "2"
+			(uuid "d39bc094-22e6-481f-b0cd-25c87b43daeb")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 40.64 77.216 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "35062a23-4b32-4806-9c11-1bfefd193fcf")
+		(property "Reference" "C10"
+			(at 43.688 77.216 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 43.688 79.756 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 77.216 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 77.216 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 40.64 77.216 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c733b9c-5b13-4e6f-8476-84b9e56b585c")
+		)
+		(pin "2"
+			(uuid "8fee6c3d-04c9-4828-9a27-36c768e99b7f")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 32.766 95.758 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3ab9490c-fa6c-4be1-a025-f13b976ec349")
+		(property "Reference" "R1"
+			(at 35.052 94.4879 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1M"
+			(at 35.052 97.0279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 33.782 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 32.766 95.758 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 32.766 95.758 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "87c33fea-a3c0-42b0-9556-6d42a086f82d")
+		)
+		(pin "1"
+			(uuid "7edbea3d-ad70-4e63-bd68-4102a6a21f5a")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 262.382 33.274 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3d82363a-aa8f-4d96-abcf-4c3f36547200")
+		(property "Reference" "#PWR039"
+			(at 262.382 39.624 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 262.382 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 262.382 33.274 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.382 33.274 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 262.382 33.274 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "253a7451-4b8b-4696-ac29-d3b087dc1419")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 34.798 50.038 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "466f4bcd-8f91-4926-8c7d-49cebe8f48f4")
+		(property "Reference" "R3"
+			(at 37.084 48.7679 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1M"
+			(at 37.084 51.3079 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.814 50.292 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.798 50.038 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 34.798 50.038 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2e4e241a-2d23-4362-a43b-6aa6dc5f77e8")
+		)
+		(pin "1"
+			(uuid "37d504f2-f0fc-4989-9424-dda8e9750c19")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 34.798 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "492d46c6-f43b-48d0-b270-9e30446c489d")
+		(property "Reference" "C9"
+			(at 37.846 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 37.846 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 34.798 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.798 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 34.798 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7b9fd468-98c9-4474-bf36-b0b2761fce25")
+		)
+		(pin "2"
+			(uuid "2a6d6c02-c69a-4a1c-a5fa-6910c27384c5")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 126.238 59.944 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4f2eddde-0af6-43ea-b854-56f624386cc8")
+		(property "Reference" "#PWR035"
+			(at 119.888 59.944 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 124.206 58.674 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 126.238 59.944 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 126.238 59.944 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 126.238 59.944 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2ba8ae61-dd66-4e0d-8dfd-b1117c91c27e")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 25.654 78.994 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "53762dfa-a743-4a0f-a4dc-dc5d7ac9e814")
+		(property "Reference" "L1"
+			(at 25.654 73.914 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7uH"
+			(at 25.654 76.454 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 25.654 78.994 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.654 78.994 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 25.654 78.994 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0a2b5e67-ddcf-486f-bb8c-0cc16d882041")
+		)
+		(pin "2"
+			(uuid "7afb1e89-9375-4b4a-94c7-0092e8ce7377")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "L1")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 32.766 108.712 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "556fdd16-5efb-435a-a9fc-248ff116a9d0")
+		(property "Reference" "#PWR024"
+			(at 32.766 115.062 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 32.766 114.046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 32.766 108.712 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 32.766 108.712 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 32.766 108.712 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "22e00eb8-e10f-4ef1-b788-94e3c9283dfa")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 59.436 107.442 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "55ffbe3b-76d2-48d1-b232-bf2cd3167269")
+		(property "Reference" "#PWR031"
+			(at 59.436 113.792 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 59.436 112.776 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 59.436 107.442 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.436 107.442 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 59.436 107.442 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "93f0ba4c-e101-4142-9c2a-4df916ab70dc")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 262.382 24.384 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5b09628d-7b26-44c7-863c-3c26a7251622")
+		(property "Reference" "R6"
+			(at 264.668 23.1139 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100K"
+			(at 264.668 25.6539 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 263.398 24.638 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.382 24.384 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 262.382 24.384 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0e1b6329-73e5-439e-8ab8-7489f1476fb9")
+		)
+		(pin "1"
+			(uuid "d96bab31-4ce2-4b64-ba98-c615d6bc6703")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 22.352 94.488 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5ca5fe34-7c1e-4324-b3aa-01b39b405e83")
+		(property "Reference" "C5"
+			(at 25.654 94.488 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7pF"
+			(at 25.654 97.028 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 22.352 94.488 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.352 94.488 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 22.352 94.488 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e0c8bb9-9d44-44e7-b766-a5281fbc5206")
+		)
+		(pin "2"
+			(uuid "a67c0e1f-9e07-4d9e-b4b1-899ab57248fe")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 59.436 103.632 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5ed8a1f6-ffac-4174-a9a3-130879b77e62")
+		(property "Reference" "R5"
+			(at 62.23 102.3619 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "102K"
+			(at 62.23 104.9019 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.452 103.886 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.436 103.632 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 59.436 103.632 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "dc944e77-eb8b-4981-a879-1bbc20652168")
+		)
+		(pin "1"
+			(uuid "f27b7db0-1a25-41ab-aacf-7fced25d4e09")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 126.238 54.864 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6f834ed6-dfc6-484d-94e6-4cf92c43e67d")
+		(property "Reference" "#PWR034"
+			(at 119.888 54.864 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 124.206 53.594 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 126.238 54.864 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 126.238 54.864 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 126.238 54.864 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8436b424-0ebb-4baa-a49d-fb149f3991ff")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 31.242 26.162 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8b588ff7-896f-48e5-b649-56d041637fa1")
+		(property "Reference" "#PWR023"
+			(at 31.242 32.512 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 35.814 29.5911 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 31.242 26.162 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.242 26.162 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 31.242 26.162 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "33ed7ac7-f9f5-4c39-9e4c-64bf9dd202aa")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 250.19 23.114 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "91d4bd36-ef9c-423f-b831-c60c909500a3")
+		(property "Reference" "C14"
+			(at 253.492 23.114 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10pF"
+			(at 253.492 25.654 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 250.19 23.114 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.19 23.114 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 250.19 23.114 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "52ef7671-c1f3-412e-913b-40dbf97bbc82")
+		)
+		(pin "2"
+			(uuid "4101347e-81b9-4d6e-8d6b-424f5e504197")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 19.812 23.114 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "92e36585-278c-41ca-9fa3-86cfa6936533")
+		(property "Reference" "C4"
+			(at 23.114 23.114 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 23.114 25.654 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 19.812 23.114 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 19.812 23.114 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 19.812 23.114 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "16655b51-3062-4dda-9402-fc0c03291ab6")
+		)
+		(pin "2"
+			(uuid "a99868d9-386c-46d6-b8fd-26303b00c2cb")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 34.798 64.516 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "93850cf6-41e3-423d-88d2-6f6016678f67")
+		(property "Reference" "#PWR030"
+			(at 34.798 70.866 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 39.37 67.9451 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 34.798 64.516 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.798 64.516 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 34.798 64.516 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "35178f96-02fb-4d59-bfd9-2324a15774c1")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 32.766 104.902 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "98ee2cb1-2e43-49fc-875a-baddc272eaf1")
+		(property "Reference" "R2"
+			(at 35.56 103.6319 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "43.2K"
+			(at 35.56 106.1719 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 33.782 105.156 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 32.766 104.902 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 32.766 104.902 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ac251d04-5078-46b2-9dfe-1b8e052c69b5")
+		)
+		(pin "1"
+			(uuid "88a74a00-6c2d-43fd-8d6d-0ca4250fd66e")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 126.238 67.564 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a084e5fb-df60-4bb1-b4c9-01e99552190b")
+		(property "Reference" "#PWR036"
+			(at 119.888 67.564 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 122.428 67.5639 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 126.238 67.564 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 126.238 67.564 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 126.238 67.564 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b58367b1-a219-461f-85de-a15887176f2d")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 23.876 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a77ac4f8-6992-4d89-a103-d0ca57b3bfdb")
+		(property "Reference" "#PWR012"
+			(at 23.876 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 28.448 55.4991 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 23.876 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 23.876 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 23.876 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d1d2e97a-1eb8-4049-909c-a36b0d192f8f")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 29.464 137.414 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b3575da7-c692-4006-903c-762dde8e3cad")
+		(property "Reference" "#PWR013"
+			(at 29.464 143.764 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 29.464 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.464 137.414 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.464 137.414 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 29.464 137.414 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f1fea9c1-34d4-4391-8ccf-100c251b4406")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 182.118 59.944 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cf69af8b-8228-45dd-bb42-8561a485688b")
+		(property "Reference" "#PWR037"
+			(at 188.468 59.944 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 184.15 57.658 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 182.118 59.944 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.118 59.944 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 182.118 59.944 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f10a4751-bcf1-43b9-b705-3fd6cd447ca5")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 43.688 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d428f047-7208-4006-b85b-b27b9a499c46")
+		(property "Reference" "C11"
+			(at 46.736 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 46.736 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.688 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.688 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 43.688 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "60b2e290-a989-4f78-b325-b61de17d3daa")
+		)
+		(pin "2"
+			(uuid "a755e918-e169-4887-9c20-05aa08b4cf9c")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "vreg:LT8337EV-1-PBF")
+		(at 126.238 49.784 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "daeb44cb-d2da-4ce1-bd0b-c4b705dadbae")
+		(property "Reference" "U1"
+			(at 154.178 39.624 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "LT8337EV-1-PBF"
+			(at 154.178 42.164 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "LQFN16_3X3X0.95_ADI"
+			(at 126.238 49.784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "LT8337EV-1-PBF"
+			(at 126.238 49.784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 126.238 49.784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "20"
+			(uuid "fd370837-5e7e-49c7-a2b8-3c6aea57ecd5")
+		)
+		(pin "8"
+			(uuid "0829e0de-ae04-4c15-82e3-242e58d5f674")
+		)
+		(pin "11"
+			(uuid "4ae95755-800a-403a-8c91-90abb8468c4f")
+		)
+		(pin "16"
+			(uuid "80da4f1d-5d0b-4343-a788-470268f916b7")
+		)
+		(pin "12"
+			(uuid "b19c60fa-1a08-4bcc-8688-b1f24b7ac20c")
+		)
+		(pin "4"
+			(uuid "5eee0672-8b35-4e2a-a0b6-c95d0ffdd627")
+		)
+		(pin "15"
+			(uuid "a74ac255-7a40-42b3-a937-9f4e5cf20d47")
+		)
+		(pin "1"
+			(uuid "dd80a060-6304-4083-b6f2-062863d5ac4d")
+		)
+		(pin "17"
+			(uuid "a44e66b5-a2c5-4518-acf1-eec9716aca8f")
+		)
+		(pin "2"
+			(uuid "ecf1cb15-430f-468f-837b-0240a54c4f43")
+		)
+		(pin "14"
+			(uuid "70e75e5c-a12e-4dca-82fd-48b8bd121435")
+		)
+		(pin "19"
+			(uuid "48993e49-dd9a-44c4-8100-ba628c0568bf")
+		)
+		(pin "5"
+			(uuid "094d50d6-1f54-4929-b3e5-644c499fbc6c")
+		)
+		(pin "7"
+			(uuid "77abe375-74f6-45ed-8f2a-f3b51ad5b37b")
+		)
+		(pin "9"
+			(uuid "fa706924-a52f-4c38-8388-e66f12d303d1")
+		)
+		(pin "10"
+			(uuid "86baff5d-eae1-4fd0-ac8d-eea973a492c4")
+		)
+		(pin "13"
+			(uuid "342ceeec-caec-4bfa-be71-5606078fd404")
+		)
+		(pin "6"
+			(uuid "4f6102b2-09cd-4a6f-bb4f-39692d57d412")
+		)
+		(pin "18"
+			(uuid "bc78b54c-a201-4cf6-bf77-47bacd02c277")
+		)
+		(pin "3"
+			(uuid "804af829-64ba-47a2-92c5-9f42b9fe06f7")
+		)
+		(pin "21"
+			(uuid "26fd0e65-0dcc-4cea-aa8e-d64f50e62320")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 250.19 25.654 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "db7b67d3-36d1-4c28-b0b1-1bb111faca34")
+		(property "Reference" "#PWR038"
+			(at 250.19 32.004 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 250.19 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 250.19 25.654 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.19 25.654 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 250.19 25.654 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2fed29b2-e3e5-451d-a84e-ea64c44e9705")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 59.944 86.106 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e5b72183-8493-47d1-a4f5-bdba7df83c31")
+		(property "Reference" "#PWR032"
+			(at 59.944 92.456 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 59.944 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 59.944 86.106 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.944 86.106 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 59.944 86.106 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7a414cae-771a-4349-9a15-10f7525bc395")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 52.578 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ec9c9205-898c-486e-bbf6-6a1b17070219")
+		(property "Reference" "C12"
+			(at 55.626 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 55.626 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.578 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.578 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 52.578 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cc10d121-150b-4aa0-8030-50482cfb2db3")
+		)
+		(pin "2"
+			(uuid "8e88b2d4-2b44-4590-a6d4-8994819b0c19")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 31.242 23.622 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe80a09d-b329-499d-bce8-dfb3e95ac92a")
+		(property "Reference" "C8"
+			(at 34.29 23.622 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 34.29 26.162 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 31.242 23.622 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.242 23.622 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 31.242 23.622 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5ae14b6b-7578-4ada-a647-a9151581098a")
+		)
+		(pin "2"
+			(uuid "83d08ff2-1946-4135-a970-e148295f0aac")
+		)
+		(instances
+			(project "PDB_general - revised"
+				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4/2b304e37-1858-4a7b-885e-9b047f59a261"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+			(project "24V boost regulator"
+				(path "/f92959dc-0761-4052-ba83-3f18cec33b73"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(group "24V design block"
+		(uuid "57e18971-e5f0-4fe6-910a-ad25af0f46c2")
+		(lib_id "24V design block:24V design block")
+		(members "026fd6d2-633a-4277-bcd4-c6b3bee709fc" "04e6267d-3185-488a-88a5-4fe67aafef5b"
+			"0675ed0a-cf23-411d-bc76-85411fb5aecd" "0981c8fc-cd6d-4f01-bfa3-f7461fbfedc8"
+			"09fe560e-37de-40c0-9e6e-50d773c2e7fc" "0f706090-0504-40b1-b906-63dcec4715d3"
+			"12494037-80a4-4fe1-b344-b4a567e10dcf" "139a104d-eb1a-4faf-ba35-acd2077d1bf4"
+			"158cbb4a-8023-40f6-93b9-9b9a8c880397" "170cbc30-6be0-4948-a995-fe256abcf31f"
+			"18792ac1-c107-45f4-b8f4-2bf37223d4a7" "1b012ba3-591a-4272-884b-715ec39b59f2"
+			"1b20a122-36df-43e6-a346-c9b685f12b4c" "1ea17fbf-a9b4-44a8-8c07-e137668795ae"
+			"20b55062-7a23-44f3-8b44-3e52d6bd3a49" "246015df-dc2d-4f33-9304-14848c1e2041"
+			"263525e0-81fa-4f48-b6fa-2d52d4c72c43" "2776b08e-f6f8-4ba3-af45-912b884c0cf4"
+			"27de3118-0577-4d97-9847-d5cf8a1a0636" "2cf4dc7d-fee1-41fc-8c8f-3364715ac06d"
+			"2eedaf7d-eea5-4634-b394-dfd65f869635" "30653a5a-3265-46e1-89a6-593fb213375f"
+			"33e27d77-93eb-4105-bd66-f08a43acb2cc" "33e77248-a546-4b24-9a50-801d88d48c05"
+			"34e0db79-7521-4758-acdd-a345ceddef16" "35062a23-4b32-4806-9c11-1bfefd193fcf"
+			"360e0370-af77-4e37-8806-85616440deb1" "39c41300-abfe-4a06-ae22-efec21d882ab"
+			"3a1d6636-678c-4890-a263-5029d0bef8b9" "3ab9490c-fa6c-4be1-a025-f13b976ec349"
+			"3b6961e8-8581-4d0b-b924-403fbb918eea" "3d82363a-aa8f-4d96-abcf-4c3f36547200"
+			"3e2797df-56a4-4e44-90ae-2900f3431a7f" "45cba812-2387-48be-a28b-4109ccf02e3c"
+			"466f4bcd-8f91-4926-8c7d-49cebe8f48f4" "48439164-6528-4148-b862-a280be618ca9"
+			"492d46c6-f43b-48d0-b270-9e30446c489d" "4d98730d-8482-4ed8-94d1-02ed578a85dc"
+			"4f2eddde-0af6-43ea-b854-56f624386cc8" "510ce72b-6f62-4e5f-b054-52aebbbc5424"
+			"53762dfa-a743-4a0f-a4dc-dc5d7ac9e814" "54b66a95-41db-4bca-9ecf-b1ad878003d8"
+			"556fdd16-5efb-435a-a9fc-248ff116a9d0" "55ffbe3b-76d2-48d1-b232-bf2cd3167269"
+			"59b15d27-ca3b-4593-bfea-b16a6dccb31d" "5b09628d-7b26-44c7-863c-3c26a7251622"
+			"5ca5fe34-7c1e-4324-b3aa-01b39b405e83" "5e214a95-e941-48cf-97df-cd257381922b"
+			"5ed8a1f6-ffac-4174-a9a3-130879b77e62" "5f0ca126-b3f5-4267-887f-754de0cd13bc"
+			"627b4138-774f-420c-b8a5-a01e730b84c4" "6859bb64-12a8-4edf-833f-095cd1a4f3a3"
+			"6ca6f219-f00e-4d81-b72d-39f9e02db471" "6f834ed6-dfc6-484d-94e6-4cf92c43e67d"
+			"73b9ec3d-739e-4d6b-a6f2-dbc073036479" "74d9d3f1-61ba-498d-b175-a4f750f9f421"
+			"770a8034-1f4a-4d59-a78d-1396ab1f3452" "7bf1aeb4-a9a1-4660-b68f-58cfc3f72895"
+			"7f69ad86-53fc-4e87-a01e-ede855d897e4" "821bf69f-fe2a-4a29-9723-dda70e029571"
+			"8649347e-56a7-461a-ab20-561595b80472" "8a792283-c0ee-448f-9a16-07a02d54b8d2"
+			"8b588ff7-896f-48e5-b649-56d041637fa1" "8e52d00b-07ad-4eb2-8de5-aedd55c6dc33"
+			"8fcb1a40-2801-47f8-be1b-4c84f04b8915" "91d4bd36-ef9c-423f-b831-c60c909500a3"
+			"92e36585-278c-41ca-9fa3-86cfa6936533" "93850cf6-41e3-423d-88d2-6f6016678f67"
+			"9609ec08-f62e-4bce-ace0-3876f4ac7a6e" "967a2c2e-cefe-4c14-b7bd-0a7710090136"
+			"96a7da70-f42b-4510-97e6-21c8ba0cbe35" "97aed291-f1af-4fa1-acf8-2de1462b5587"
+			"98ee2cb1-2e43-49fc-875a-baddc272eaf1" "9c1c6d00-a38e-489a-a6c7-31859951c138"
+			"9c44b895-9752-49a8-955d-b0ab914d11bf" "9fc3cb66-879f-4942-afe2-a30ce50a94dd"
+			"a084e5fb-df60-4bb1-b4c9-01e99552190b" "a0df1bf9-a483-44b9-bb1d-07f94fbadb86"
+			"a175e095-e3ca-4b7b-b23b-a30425814978" "a1fc1bf3-089a-4dbd-ad1c-7006ba5b7320"
+			"a2434d2a-cd9f-43f9-ad91-1f41e8a40370" "a44349ef-2b6d-4f1b-8aa7-d4e0917e1264"
+			"a4c00f97-9aa0-40c0-997e-bb25eb09dd2b" "a77ac4f8-6992-4d89-a103-d0ca57b3bfdb"
+			"acf0691f-5f9d-43ec-b88e-aadd3a87b2de" "ad6444a9-1dde-4909-8a6e-25eefef3ee36"
+			"afc08ccf-a0ee-4ded-b598-86d729c76c11" "b0338ee3-4342-4636-bc5b-2cf896209538"
+			"b3575da7-c692-4006-903c-762dde8e3cad" "b3bf0dc8-c242-4a22-98ee-242a3f7732eb"
+			"b4b54892-c829-4b13-a273-a4b59cd69db8" "b6c10f3c-72b1-4b12-8c87-ffef4c455667"
+			"b991b7ad-4f1a-4bdf-9c4a-0a11e98e44e5" "bb8a419a-e637-4267-bc83-333686c65d5a"
+			"bccef1d9-aa2f-4ca9-950e-5dae05d8ffea" "bd201adb-99e5-4aec-a887-1d52249d74ba"
+			"be23af82-0eb2-431e-937b-752ca5b3c183" "bf81b009-ad23-4c99-b7d1-042c1ffecd61"
+			"c2e55b04-d6a8-42ca-b016-7514210d1396" "c3380b19-030b-4e64-9f80-2a41ab5be588"
+			"c3f93f1d-0fc3-489b-8a24-f59570c8525a" "c7de9aca-fca4-46a2-8225-f96765f64ba8"
+			"c83f42e5-fe9f-4c31-8f65-cce8a37d7c4c" "ca39af36-f3bb-4439-ad11-838f66719e50"
+			"cc4d02db-9936-46a2-b504-5496255643e0" "cf69af8b-8228-45dd-bb42-8561a485688b"
+			"d3e61db8-85ac-4ea0-a4ee-569de1ec9efe" "d428f047-7208-4006-b85b-b27b9a499c46"
+			"d6720580-6949-4ced-8bca-fa5000d4e141" "d7576e23-dbc4-4c25-9c9f-e6d5cd647c3f"
+			"d79abe91-888d-4edd-9657-326fa127dace" "dac4a0a2-90da-4673-a42e-40219706fa78"
+			"daeb44cb-d2da-4ce1-bd0b-c4b705dadbae" "db7b67d3-36d1-4c28-b0b1-1bb111faca34"
+			"db9c8a10-014b-4cb0-a107-678ca5fad30a" "dc51b407-b3a3-40de-aa96-a6373c661b0a"
+			"dd11d939-b916-43b0-b753-7d7a90b9a698" "e23c700c-6d08-4680-a458-e086146a2258"
+			"e2ccc8d6-8d43-487d-af4b-594ca50a6352" "e5b72183-8493-47d1-a4f5-bdba7df83c31"
+			"e8831a4d-c18e-4f4f-98a7-137c76dcff15" "eaf06fda-0df4-4078-ae03-14a27a5a864e"
+			"ec9c9205-898c-486e-bbf6-6a1b17070219" "ecf5c34b-0036-4561-9992-1a1198cbf127"
+			"ee3c75b9-6c87-41b8-b649-76eb5b81a884" "efec2b1a-0c57-44e7-94d9-eac7fc61fe46"
+			"f1ddaf2e-a997-4c73-b55e-938d6d666653" "f37e500d-bd06-4ecd-ad14-24f1979ef6f9"
+			"f69d4739-f728-49e8-b549-65685e863c00" "f6b7ddfe-8040-4205-aa1c-485183da7d0b"
+			"fb1dfdb4-3375-4237-abaf-ba9c503ee89f" "fb79a72b-4179-4b70-875f-4348a5b5f261"
+			"fe62e96c-8c21-40d8-86ec-2a7d78b861c7" "fe80a09d-b329-499d-bce8-dfb3e95ac92a"
+		)
+	)
 )
