@@ -10101,8 +10101,8 @@
 		)
 	)
 	(sheet
-		(at 75.438 242.316)
-		(size 27.432 11.43)
+		(at 71.628 242.316)
+		(size 30.48 10.922)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -10115,9 +10115,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "1e746242-f907-4265-a2d2-d4700f538713")
+		(uuid "2b304e37-1858-4a7b-885e-9b047f59a261")
 		(property "Sheetname" "24V Regulator"
-			(at 75.438 241.6044 0)
+			(at 71.628 241.6044 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10127,8 +10127,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "untitled.kicad_sch1.kicad_sch"
-			(at 75.438 254.3306 0)
+		(property "Sheetfile" "24v_reg.kicad_sch"
+			(at 71.628 253.8226 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10173,7 +10173,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "untitled.kicad_sch"
+		(property "Sheetfile" "12V_reg.kicad_sch"
 			(at 27.432 253.8226 0)
 			(show_name no)
 			(do_not_autoplace no)
