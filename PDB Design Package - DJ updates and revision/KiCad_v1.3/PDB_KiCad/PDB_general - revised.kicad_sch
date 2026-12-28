@@ -3046,6 +3046,16 @@
 	)
 	(wire
 		(pts
+			(xy 72.39 247.142) (xy 72.39 246.888)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07dc5a61-f36c-4cf0-b57c-ea0e057c3e5f")
+	)
+	(wire
+		(pts
 			(xy 93.726 75.438) (xy 101.854 75.438)
 		)
 		(stroke
@@ -9907,7 +9917,7 @@
 			)
 		)
 		(pin "24V_IN" input
-			(at 72.39 246.888 180)
+			(at 72.39 247.142 180)
 			(uuid "42fffabb-a8a6-4a9c-9ef5-5b350cd0e5bb")
 			(effects
 				(font
