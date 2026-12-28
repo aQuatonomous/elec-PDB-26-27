@@ -3774,6 +3774,26 @@
 		)
 		(uuid "0ac0948c-ea3b-4c57-aa44-0df740b77c82")
 	)
+	(label "Boost_IN"
+		(at 112.014 164.592 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "15cc541c-df85-47a5-841a-2515c386c61e")
+	)
+	(label "Boost_IN"
+		(at 72.39 246.888 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1a1a8cfa-d451-496f-92be-b9ddeeaee21e")
+	)
 	(label "24V_GATE"
 		(at 45.72 179.832 0)
 		(effects
@@ -3803,6 +3823,16 @@
 			(justify right bottom)
 		)
 		(uuid "399c9d3d-bc5c-4788-9510-9712e84828b6")
+	)
+	(label "Boost_OUT"
+		(at 102.87 246.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3a4b8023-ac80-4fff-8964-697f8afd6367")
 	)
 	(label "+24V"
 		(at 113.792 203.708 0)
@@ -3884,6 +3914,16 @@
 		)
 		(uuid "93bd3f62-e11c-460c-a319-c7ede7785418")
 	)
+	(label "Boost_OUT"
+		(at 27.94 203.708 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b217cbd9-053f-491c-ac86-7a89b14bbf45")
+	)
 	(label "+24V"
 		(at 384.81 83.312 180)
 		(effects
@@ -3893,17 +3933,6 @@
 			(justify right bottom)
 		)
 		(uuid "bf50494e-404c-4e7b-90f3-0e5a9f514a11")
-	)
-	(hierarchical_label "24V_OUT"
-		(shape input)
-		(at 27.94 203.708 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "670e897a-fda2-46fa-a3cc-c83e3b81862d")
 	)
 	(hierarchical_label "12V_OUT"
 		(shape input)
@@ -3915,17 +3944,6 @@
 			(justify right)
 		)
 		(uuid "7d03046a-cbfd-49ae-bdfd-99d3dcad4d13")
-	)
-	(hierarchical_label "24V_IN"
-		(shape input)
-		(at 112.014 164.592 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "aaf03f5b-27b1-43db-9ff7-af3d354d0605")
 	)
 	(hierarchical_label "12V_IN"
 		(shape input)
@@ -9851,7 +9869,7 @@
 		)
 	)
 	(sheet
-		(at 71.628 242.316)
+		(at 72.39 242.062)
 		(size 30.48 10.922)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9867,7 +9885,7 @@
 		)
 		(uuid "2b304e37-1858-4a7b-885e-9b047f59a261")
 		(property "Sheetname" "24V Regulator"
-			(at 71.628 241.6044 0)
+			(at 72.39 241.3504 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9878,7 +9896,7 @@
 			)
 		)
 		(property "Sheetfile" "24v_reg.kicad_sch"
-			(at 71.628 253.8226 0)
+			(at 72.39 253.5686 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9886,6 +9904,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "24V_IN" input
+			(at 72.39 246.888 180)
+			(uuid "42fffabb-a8a6-4a9c-9ef5-5b350cd0e5bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "24V_OUT" input
+			(at 102.87 246.38 0)
+			(uuid "cc3a91bf-1eef-4f55-b337-f3429ccc2ca5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
