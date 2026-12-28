@@ -2971,12 +2971,6 @@
 		(uuid "548e49f3-1e76-42dc-a5c6-69c25863f9c4")
 	)
 	(junction
-		(at 103.632 203.708)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "744083b5-1ac3-429f-aecd-4b419db4b091")
-	)
-	(junction
 		(at 67.31 29.972)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3005,12 +2999,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c133b47a-5252-488d-8ac9-20605734404c")
-	)
-	(junction
-		(at 106.68 164.592)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c388180e-5317-482d-a25a-53b8f34e9c51")
 	)
 	(junction
 		(at 46.736 111.252)
@@ -3095,16 +3083,6 @@
 			(type default)
 		)
 		(uuid "10126379-ffba-4705-b8bb-d6b878e71d4a")
-	)
-	(wire
-		(pts
-			(xy 103.632 203.708) (xy 113.792 203.708)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11f867dc-b809-4b61-a3a6-eb1aeb2cc028")
 	)
 	(wire
 		(pts
@@ -3468,7 +3446,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 164.592) (xy 106.68 164.592)
+			(xy 99.06 164.592) (xy 112.014 164.592)
 		)
 		(stroke
 			(width 0)
@@ -3578,16 +3556,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 164.592) (xy 112.014 164.592)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd92d962-14dc-4fbb-88ff-364ee9dc03d8")
-	)
-	(wire
-		(pts
 			(xy 58.42 164.592) (xy 68.58 164.592)
 		)
 		(stroke
@@ -3678,16 +3646,6 @@
 	)
 	(wire
 		(pts
-			(xy 103.632 203.708) (xy 103.632 198.628)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc1b057a-b41d-4da9-9957-40f3ded087a4")
-	)
-	(wire
-		(pts
 			(xy 54.61 29.972) (xy 54.61 35.052)
 		)
 		(stroke
@@ -3695,16 +3653,6 @@
 			(type default)
 		)
 		(uuid "de65f3af-75e9-4e87-941f-6ca1f493c479")
-	)
-	(wire
-		(pts
-			(xy 106.68 164.592) (xy 106.68 159.512)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df1637c8-49bb-47ee-8622-c6f1c109a9e6")
 	)
 	(wire
 		(pts
@@ -3778,7 +3726,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.932 203.708) (xy 103.632 203.708)
+			(xy 90.932 203.708) (xy 113.792 203.708)
 		)
 		(stroke
 			(width 0)
@@ -4297,105 +4245,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PDB:TestPoint")
-		(at 106.68 159.512 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0f01eec9-1564-4dce-b736-fcd351d324f8")
-		(property "Reference" "TP201"
-			(at 107.95 155.702 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 106.68 164.592 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
-			(at 106.68 159.512 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 159.512 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Test point loop"
-			(at 106.68 159.512 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Keystone"
-			(at 106.68 159.512 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "5000"
-			(at 106.68 159.512 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "603a4be3-67c0-4b87-96c6-2e3f7f0368a3")
-		)
-		(instances
-			(project "PDB_general - revised"
-				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4"
-					(reference "TP201")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PDB:Conn_01x04")
 		(at 392.43 80.772 0)
 		(unit 1)
@@ -4778,105 +4627,6 @@
 			(project "PDB_general - revised"
 				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4"
 					(reference "TP103")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PDB:TestPoint")
-		(at 103.632 198.628 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "289eed1d-a9eb-4cae-aece-2fa3ab4654dd")
-		(property "Reference" "TP203"
-			(at 104.902 194.818 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 103.632 203.708 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
-			(at 103.632 198.628 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 103.632 198.628 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Test point loop"
-			(at 103.632 198.628 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Keystone"
-			(at 103.632 198.628 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "5000"
-			(at 103.632 198.628 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dfe73ce7-7bf1-47fa-b01d-9b2751f7d25f")
-		)
-		(instances
-			(project "PDB_general - revised"
-				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4"
-					(reference "TP203")
 					(unit 1)
 				)
 			)
