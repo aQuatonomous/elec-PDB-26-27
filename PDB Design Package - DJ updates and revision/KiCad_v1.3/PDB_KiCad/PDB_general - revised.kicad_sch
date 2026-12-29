@@ -2853,7 +2853,7 @@
 		)
 		(uuid "4ea7f6a1-f4a7-40cb-a11f-1c2da8fd7681")
 	)
-	(text "Output terminals"
+	(text "OuProb pointut terminals"
 		(exclude_from_sim no)
 		(at 376.174 14.478 0)
 		(effects
@@ -3005,12 +3005,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cda02734-6993-4ff7-9c23-92acf9f33a30")
-	)
-	(junction
-		(at 35.052 203.708)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d89697b5-75b0-4e8a-b87b-82cea5a5148d")
 	)
 	(junction
 		(at 70.866 75.438)
@@ -3406,7 +3400,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.052 203.708) (xy 45.212 203.708)
+			(xy 27.94 203.708) (xy 45.212 203.708)
 		)
 		(stroke
 			(width 0)
@@ -3596,16 +3590,6 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 203.708) (xy 35.052 203.708)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc46358c-13ba-4db3-8f18-22b285b7cd94")
-	)
-	(wire
-		(pts
 			(xy 46.736 111.252) (xy 46.736 106.172)
 		)
 		(stroke
@@ -3613,16 +3597,6 @@
 			(type default)
 		)
 		(uuid "ccc3bee5-cb93-4283-a701-8eb1dbf5209c")
-	)
-	(wire
-		(pts
-			(xy 35.052 203.708) (xy 35.052 198.628)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cecec99f-815b-4fa6-8833-825d4f76e785")
 	)
 	(wire
 		(pts
@@ -4572,7 +4546,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1a3d990d-c490-490d-9b49-82d871afb026")
-		(property "Reference" "TP103"
+		(property "Reference" "12V_Probe_OUT1"
 			(at 48.006 100.584 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4654,7 +4628,7 @@
 		(instances
 			(project "PDB_general - revised"
 				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4"
-					(reference "TP103")
+					(reference "12V_Probe_OUT1")
 					(unit 1)
 				)
 			)
@@ -5004,8 +4978,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "368002dd-8308-423b-9694-44f76334de2f")
-		(property "Reference" "TP1"
-			(at 106.68 21.082 0)
+		(property "Reference" "BATT_PROBE1"
+			(at 106.426 19.812 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5086,7 +5060,7 @@
 		(instances
 			(project "PDB_general - revised"
 				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4"
-					(reference "TP1")
+					(reference "BATT_PROBE1")
 					(unit 1)
 				)
 			)
@@ -7522,7 +7496,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "96fc4d60-b408-4bc9-b4c8-3d40fbad0a85")
-		(property "Reference" "TP2"
+		(property "Reference" "GND_PROBE1"
 			(at 161.29 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7604,7 +7578,7 @@
 		(instances
 			(project "PDB_general - revised"
 				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4"
-					(reference "TP2")
+					(reference "GND_PROBE1")
 					(unit 1)
 				)
 			)
@@ -9502,105 +9476,6 @@
 	)
 	(symbol
 		(lib_id "PDB:TestPoint")
-		(at 35.052 198.628 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f3f14819-cdd7-429a-a792-3e86ef212591")
-		(property "Reference" "TP202"
-			(at 36.322 194.818 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 35.052 203.708 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
-			(at 35.052 198.628 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 35.052 198.628 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Test point loop"
-			(at 35.052 198.628 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Keystone"
-			(at 35.052 198.628 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "5000"
-			(at 35.052 198.628 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f3cc7c5b-814d-4c35-a1b0-f7bb55656669")
-		)
-		(instances
-			(project "PDB_general - revised"
-				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4"
-					(reference "TP202")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PDB:TestPoint")
 		(at 93.726 70.358 0)
 		(unit 1)
 		(body_style 1)
@@ -9610,7 +9485,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4d61bc1-d303-47da-a789-b7579840beee")
-		(property "Reference" "TP101"
+		(property "Reference" "12V_Probe_IN1"
 			(at 94.996 66.548 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9692,7 +9567,7 @@
 		(instances
 			(project "PDB_general - revised"
 				(path "/e243fc58-831f-4c5f-baab-eccacee5cca4"
-					(reference "TP101")
+					(reference "12V_Probe_IN1")
 					(unit 1)
 				)
 			)
