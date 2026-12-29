@@ -3748,6 +3748,26 @@
 		)
 		(uuid "04374f4f-e1cc-4494-913c-691ccbd54a10")
 	)
+	(label "Buck_OUT"
+		(at 27.94 111.252 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "05e13609-ad16-4bb3-810b-c2843e49b2e0")
+	)
+	(label "Buck_IN"
+		(at 22.098 249.682 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "07f082ee-a01b-4fff-acc8-b2be8027266a")
+	)
 	(label "12V_GATE"
 		(at 45.466 90.678 0)
 		(effects
@@ -3787,6 +3807,16 @@
 			(justify left bottom)
 		)
 		(uuid "2db9939c-43cd-470f-88df-4a398bad2d3e")
+	)
+	(label "Buck_OUT"
+		(at 49.53 249.428 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2e57e351-acb6-4ebc-a920-a646604245ab")
 	)
 	(label "+12V"
 		(at 385.318 19.304 180)
@@ -3918,27 +3948,15 @@
 		)
 		(uuid "bf50494e-404c-4e7b-90f3-0e5a9f514a11")
 	)
-	(hierarchical_label "12V_OUT"
-		(shape input)
-		(at 27.94 111.252 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7d03046a-cbfd-49ae-bdfd-99d3dcad4d13")
-	)
-	(hierarchical_label "12V_IN"
-		(shape input)
+	(label "Buck_IN"
 		(at 101.854 75.438 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "c98592b4-98a1-48cb-a056-5e797573ceb5")
+		(uuid "dab1a481-af87-4b06-9f0b-154ee504d982")
 	)
 	(symbol
 		(lib_id "PDB:MountingHole")
@@ -9820,7 +9838,7 @@
 		)
 	)
 	(sheet
-		(at 27.432 241.808)
+		(at 22.098 243.586)
 		(size 27.432 11.43)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9836,7 +9854,7 @@
 		)
 		(uuid "6067ec8c-3e18-4b98-8f6b-014eb9f610c4")
 		(property "Sheetname" "12V Regulator"
-			(at 27.432 241.0964 0)
+			(at 22.098 242.8744 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9847,7 +9865,7 @@
 			)
 		)
 		(property "Sheetfile" "12V_reg.kicad_sch"
-			(at 27.432 253.8226 0)
+			(at 22.098 255.6006 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9855,6 +9873,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "12V_IN" input
+			(at 22.098 249.682 180)
+			(uuid "c8d9da93-cb46-4703-afb9-668e9c4aed2d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "12V_OUT" input
+			(at 49.53 249.428 0)
+			(uuid "000327b0-85be-4090-ac31-334e585c31be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
