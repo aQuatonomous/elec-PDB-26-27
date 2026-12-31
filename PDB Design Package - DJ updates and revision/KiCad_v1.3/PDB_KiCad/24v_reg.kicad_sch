@@ -4769,7 +4769,7 @@
 				)
 			)
 		)
-		(property "Footprint" "vreg:LQFN16_3X3X0.95_ADI"
+		(property "Footprint" "vreg:LQFN16_3X3X0.95_ADI-L"
 			(at 126.238 50.038 0)
 			(hide yes)
 			(show_name no)
